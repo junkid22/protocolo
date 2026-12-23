@@ -1,2 +1,2 @@
 # protocolo
-App de Protocolo da SECOM
+App de Protocolo
