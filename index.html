@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#050C19">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>Protocolo de Documentos</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<style>
+html,body{margin:0;height:100%;background:#050C19;overflow:hidden}
+iframe{position:fixed;inset:0;width:100%;height:100%;border:0;background:#050C19}
+#aviso{display:none;position:fixed;inset:0;align-items:center;justify-content:center;padding:24px;color:#e8edf5;font:16px/1.5 system-ui,sans-serif;text-align:center}
+</style>
+</head>
+<body>
+<div id="aviso">Falta colocar o endereço do sistema no arquivo index.html (linha ENDERECO).</div>
+<script>
+var ENDERECO = "https://script.google.com/macros/s/AKfycbwlvj9v-hss0561cSDvMDKNPdsrRh7AnUOVCOM4JEo-su5QO4DltL-OyGUDj5osO66ozg/exec";
+if (ENDERECO.indexOf("https://script.google.com/") !== 0) {
+  document.getElementById("aviso").style.display = "flex";
+} else {
+  var f = document.createElement("iframe");
+  f.src = ENDERECO;
+  f.setAttribute("title", "Protocolo de Documentos");
+  f.setAttribute("allow", "clipboard-write");
+  document.body.appendChild(f);
+}
+</script>
+</body>
+</html>
